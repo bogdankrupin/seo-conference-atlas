@@ -1,6 +1,6 @@
 {
   "schema": "conference-atlas/v2",
-  "generated_at": "2026-11-23T18:00:27+00:00",
+  "generated_at": "2026-11-30T19:05:01+00:00",
   "source": "us",
   "engines": [
     "ai-overview"
@@ -90,7 +90,7 @@
       "domain": "salesforce.com",
       "url": "https://salesforce.com",
       "ai": 100,
-      "ai_prompts": 705,
+      "ai_prompts": 703,
       "brand": "Dreamforce"
     },
     {
@@ -141,7 +141,7 @@
       "domain": "dmexco.com",
       "url": "https://dmexco.com",
       "ai": 74,
-      "ai_prompts": 124,
+      "ai_prompts": 123,
       "brand": "DMEXCO"
     },
     {
@@ -209,7 +209,7 @@
       "domain": "contentmarketingworld.com",
       "url": "https://contentmarketingworld.com",
       "ai": 66,
-      "ai_prompts": 77,
+      "ai_prompts": 76,
       "brand": "Content Marketing World"
     },
     {
@@ -276,7 +276,7 @@
       "cat": "Marketing",
       "domain": "ana.net",
       "url": "https://ana.net",
-      "ai": 33,
+      "ai": 34,
       "ai_prompts": 8,
       "brand": "ANA Masters of Marketing"
     },
@@ -412,7 +412,7 @@
       "cat": "SEO",
       "domain": "smxexpo.com",
       "url": "https://smxexpo.com",
-      "ai": 33,
+      "ai": 34,
       "ai_prompts": 8,
       "brand": "SMX Munich"
     },
